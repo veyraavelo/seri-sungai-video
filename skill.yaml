@@ -1,0 +1,7 @@
+name: seri_sungai_video
+title: Seri Sungai Video
+description: Create consistent vertical river cooking animation episodes from a reference style with keyframes, video prompts, QA checks, posting text, and download links.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
